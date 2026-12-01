@@ -1,7 +1,7 @@
 {
   "source": "https://github.com/tdlib/td",
-  "sourceRevision": "b29c8c09a51ca05c7e74b075be5a275c597a0e32",
-  "sourceDate": "2026-11-30T16:22:12+03:00",
+  "sourceRevision": "d18edaa2992e9caf2968d44b5fb8bec52ebd1e66",
+  "sourceDate": "2026-12-01T13:28:49+03:00",
   "schemaPath": "td/generate/scheme/telegram_api.tl",
   "versionPath": "td/telegram/Version.h",
   "latestLayer": 234,
