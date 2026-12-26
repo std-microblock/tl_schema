@@ -1,10 +1,10 @@
 {
   "source": "https://github.com/tdlib/td",
-  "sourceRevision": "efc8bd090f5e26358dab9019714202c79ce5723e",
-  "sourceDate": "2026-12-21T20:54:36+03:00",
+  "sourceRevision": "61f2c63ee8aa0020f00d1d937b3eefb47a466767",
+  "sourceDate": "2026-12-25T14:56:43+03:00",
   "schemaPath": "td/generate/scheme/telegram_api.tl",
   "versionPath": "td/telegram/Version.h",
-  "latestLayer": 236,
+  "latestLayer": 238,
   "layers": {
     "98": {
       "requestedLayer": 98,
@@ -941,6 +941,14 @@
       "file": "layer-236.tl",
       "sha256": "c6dd938452fbab48af6f103141cf2733897f40e33a684c9a628c758fa1c9390e",
       "bytes": 309813
+    },
+    "238": {
+      "requestedLayer": 238,
+      "reportedLayer": 238,
+      "sourceCommit": "48b4c4b1aaa24244f6a1795a39c9d33c2e73b06b",
+      "file": "layer-238.tl",
+      "sha256": "77499b25fdd2ea849641e3fa208ec14077357353a4d0076692b6717ae6aed34c",
+      "bytes": 312714
     }
   }
 }
